@@ -10,3 +10,7 @@ Password Generator in C++  This repository contains a simple password generator 
 **User Interaction:** Prompts user for input on desired password composition.
 
 **Password Shuffling:** Randomly shuffles the generated characters to ensure a secure and unpredictable password.
+
+## Licence
+
+© 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).
