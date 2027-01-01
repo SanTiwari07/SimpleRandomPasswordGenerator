@@ -29,19 +29,19 @@ int main()
         uniform_int_distribution<> dis(0, 25);
         output[a] = big[dis(gen)];
     }
-    for (int a = bi - 1; a < bi + sm - 1; a++)
+    for (int a = bi; a < bi + sm; a++)
     {
         uniform_int_distribution<> dis(0, 25);
         output[a] = small[dis(gen)];
     }
-    for (int a = sm + bi - 1; a < +nu + bi + sm - 1; a++)
+    for (int a = sm + bi; a < +nu + bi + sm; a++)
     {
         uniform_int_distribution<> dis(0, 9);
         output[a] = num[dis(gen)];
     }
-    for (int a = sm + nu + bi - 1; a < nu + sp + bi + sm - 1; a++)
+    for (int a = sm + nu + bi; a < nu + sp + bi + sm; a++)
     {
-        uniform_int_distribution<> dis(0, 31);
+        uniform_int_distribution<> dis(0, 28);
         output[a] = special[dis(gen)];
     }
     cout << "Your Password is: ";

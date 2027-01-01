@@ -1,16 +1,41 @@
-# Simple-Random-Password-Generator
-Password Generator in C++  This repository contains a simple password generator program written in C++. The program allows users to specify the number of uppercase letters, lowercase letters, numbers, and special characters they want in their password.
-# Features:
-**Customizable Password Length:** Users can choose how many uppercase letters, lowercase letters, numbers, and special characters to include.
+<p align="center">
+  <img src="docs/images/banner.webp" width="100%" alt="Password Generator: shuffles a password from the mix you pick.">
+</p>
 
-**Random Password Generation:** Utilizes rand() function to generate random characters, numbers, and special symbols.
+<h1 align="center">Password Generator</h1>
 
-**Character Pools:** Includes predefined arrays of uppercase letters, lowercase letters, numbers, and special characters.
+<p align="center">
+  <strong>Choose how many letters, numbers and symbols. Get a shuffled password.</strong><br>
+  A small C++ program from my first year.
+</p>
 
-**User Interaction:** Prompts user for input on desired password composition.
+<p align="center">
+  <a href="https://www.youtube.com/shorts/NmWtVPCfJqo"><img src="https://img.shields.io/badge/Watch_the_Short-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the Short"></a>
+</p>
 
-**Password Shuffling:** Randomly shuffles the generated characters to ensure a secure and unpredictable password.
+Tell it how many capitals, small letters, numbers and symbols you want. It picks them at random and mixes them up.
+
+<p align="center">
+  <img src="docs/images/output.webp" width="86%" alt="Terminal: 3 capitals, 4 small letters, 3 numbers and 2 symbols give a 12 character password">
+</p>
+
+## Two versions
+
+- [**Version 1**](code%20version%201.cpp) used the clock for its random numbers, so it had to wait one second for every character.
+- [**Version 2**](code%20version%202.cpp) uses a proper random generator and answers at once.
+
+## Good to know
+
+This was written to learn C++. For accounts you care about, use a password manager.
+
+<p align="center">
+  <a href="https://www.youtube.com/shorts/NmWtVPCfJqo"><img src="docs/images/watch.webp" width="100%" alt="Play the YouTube Short: My First-Year C and ML Code"></a>
+</p>
+
+This project is finished and archived. Thank you for stopping by.
 
 ## Licence
 
 © 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).
+
+<p align="center"><sub><b>Password Generator</b> · <a href="https://santiwari07.github.io">More projects by Sanskar Tiwari</a></sub></p>
